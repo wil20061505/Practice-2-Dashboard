@@ -246,7 +246,7 @@ Notebook được thiết kế để ghi nhận và so sánh các kết quả sa
 Dự án được chia thành 6 vai trò theo notebook:
 
 | Thành viên | Phần phụ trách |
-|---|---|
+
 | 1. Trưởng nhóm | Cài đặt môi trường, cấu hình |
 | 2. Dữ liệu | Chuẩn bị dữ liệu, EDA |
 | 3. Baseline và kiến trúc | Baseline, tải/điều chỉnh mô hình, khám phá kiến trúc |
