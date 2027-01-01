@@ -1,6 +1,13 @@
-numpy
-pandas
-matplotlib
-torch
-torchvision
-tensorboard
+# PyTorch ban GPU (CUDA 13.2). GPU GTX 10xx tro ve truoc: doi ca 3 cho "cu132" thanh "cu126"
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.14.1+cu132
+torchvision==0.29.1+cu132
+
+numpy==2.6.0
+pandas==3.1.2
+matplotlib==3.11.2
+tensorboard==2.22.0
+scikit-learn
+jinja2
+ipython
+ipykernel
